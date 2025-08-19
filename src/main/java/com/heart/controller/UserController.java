@@ -1,0 +1,96 @@
+package com.heart.controller;
+
+import com.heart.domain.FeedBack;
+import com.heart.domain.User;
+import com.heart.mapper.UserMapper;
+import com.heart.service.UserService;
+import com.heart.util.Result;
+import jakarta.servlet.http.HttpServletResponse;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.*;
+
+import java.text.SimpleDateFormat;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.Date;
+import java.util.List;
+
+@RestController
+@CrossOrigin
+public class UserController {
+    @Autowired
+    UserMapper userMapper;
+
+    @Autowired
+    UserService userService;
+
+    @PostMapping("/login")
+    public Result login(@RequestParam String name, @RequestParam String password){
+        User user = userMapper.login(name);
+        if(userService.login(name, password)){
+            return Result.success(user.getId());
+        } else
+            return Result.error("500","输入错误，请重新输入");
+    }
+
+    @PostMapping("/register")
+    public Result register(@RequestParam String name, @RequestParam String password, HttpServletResponse response){
+        if(!userService.regNum(name)){
+            return Result.error("501","用户名已存在","服务错误");
+        }
+        if(userMapper.register(name,password)==1){
+            return Result.success("注册成功");
+        }
+        return Result.error("注册失败");
+    }
+
+    @PostMapping("/password")
+    public Result password(@RequestParam String name, @RequestParam String password,HttpServletResponse response){
+        if(userService.password(name, password)){
+            return Result.success();
+        }
+        //response.setStatus(401);
+        return Result.error("服务错误");
+    }
+
+    @PutMapping("/personal")
+    public Result personal(@RequestBody User user){
+        try{
+            int num=userMapper.personal(user);
+            if(num==1){
+                return Result.success();
+            }else return Result.error("修改失败");
+        }catch (Exception e){
+            return Result.error("服务异常");
+        }
+    }
+
+    @GetMapping("/getper")
+    public Result getPer(@RequestParam String id){
+        try{
+            List<User> list=userMapper.getPersonal(id);
+                return Result.success(list);
+        }catch (Exception e){
+            return Result.error("服务异常");
+        }
+    }
+
+    @PostMapping("/feedback")
+    public Result feedback(@RequestBody FeedBack feedBack){
+        System.out.println(feedBack);
+        try{
+            //feedBack.setDate(new Date());
+            SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
+            String formattedDate = sdf.format(new Date());
+            System.out.println("格式化后的日期: " + formattedDate);
+            feedBack.setDate(formattedDate);
+
+            System.out.println(feedBack.getDate());
+            userMapper.feedback(feedBack);
+
+            return Result.success();
+        }catch (Exception e){
+            return Result.error("服务错误");
+        }
+    }
+}

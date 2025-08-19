@@ -1,0 +1,427 @@
+08:18:16:53:45  INFO 54500 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 54500 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:16:53:45 DEBUG 54500 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:16:53:45  INFO 54500 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:16:53:46  INFO 54500 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:16:53:46  INFO 54500 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:16:53:46  INFO 54500 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+08:18:16:53:46  INFO 54500 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:16:53:46  INFO 54500 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:16:53:46  INFO 54500 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:16:53:46  INFO 54500 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:16:53:46  INFO 54500 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:16:53:46  INFO 54500 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:16:53:46  INFO 54500 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:16:53:46  INFO 54500 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1559 ms
+08:18:16:53:48  INFO 54500 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:16:53:48  INFO 54500 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 3.468 seconds (process running for 4.142)
+08:18:16:54:11  INFO 54500 --- [heart] [http-nio-8086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:16:54:11  INFO 54500 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:16:54:11  INFO 54500 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+08:18:16:54:15  INFO 54500 --- [heart] [http-nio-8086-exec-1] com.heart.service.XunfeiService          : 完整响应: 别太伤心啦（难过、失落）！他们不理你可能并不是你的问题呀。有些人可能就是自顾自忙着自己的事儿，没顾得上和你互动呢。你要知道，你自身可是有很多闪光点的，别因为他们暂时的不理睬就否定自己。而且呀，说不定过段时间他们就主动来找你啦，咱先别一直陷在这种难过的情绪里，开开心心的，好吗？ 
+08:18:17:26:10  INFO 54500 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:17:26:10  INFO 54500 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:17:26:10  INFO 54500 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:18:55:25  INFO 54868 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 54868 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:18:55:25 DEBUG 54868 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:18:55:25  INFO 54868 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:18:55:26  INFO 54868 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:18:55:26  INFO 54868 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:18:55:26  INFO 54868 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+08:18:18:55:26  INFO 54868 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:18:55:26  INFO 54868 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:18:55:26  INFO 54868 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:18:55:26  INFO 54868 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:18:55:26  INFO 54868 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:18:55:26  INFO 54868 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:18:55:26  INFO 54868 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:18:55:26  INFO 54868 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 713 ms
+08:18:18:55:27  INFO 54868 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:18:55:27  INFO 54868 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.63 seconds (process running for 2.037)
+08:18:18:56:04  INFO 54868 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:18:56:04  INFO 54868 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:18:56:04  INFO 54868 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:18:56:06  INFO 31028 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 31028 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:18:56:06 DEBUG 31028 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:18:56:06  INFO 31028 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:18:56:07  INFO 31028 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:18:56:07  INFO 31028 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:18:56:07  INFO 31028 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+08:18:18:56:07  INFO 31028 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:18:56:07  INFO 31028 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:18:56:07  INFO 31028 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:18:56:07  INFO 31028 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:18:56:07  INFO 31028 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:18:56:07  INFO 31028 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:18:56:07  INFO 31028 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:18:56:07  INFO 31028 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 710 ms
+08:18:18:56:08  INFO 31028 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:18:56:08  INFO 31028 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.64 seconds (process running for 1.978)
+08:18:18:56:11  INFO 31028 --- [heart] [http-nio-8086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:18:56:11  INFO 31028 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:18:56:11  INFO 31028 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+08:18:18:56:14  INFO 31028 --- [heart] [http-nio-8086-exec-1] com.heart.service.DoubaoService          : 完整响应: 哇哦！被大家夸真的是超棒的体验呢！能感受到你现在满心的喜悦和兴奋呀（兴奋、喜悦）。被认可的感觉是不是特别好~希望这样的开心时刻能常常有，以后继续闪闪发光，收获更多的夸赞！ 
+08:18:18:57:26  INFO 31028 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:18:57:26  INFO 31028 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:18:57:26  INFO 31028 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:18:57:29  INFO 23172 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 23172 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:18:57:29 DEBUG 23172 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:18:57:29  INFO 23172 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:18:57:30  INFO 23172 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:18:57:30  INFO 23172 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:18:57:30  INFO 23172 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+08:18:18:57:30  INFO 23172 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:18:57:30  INFO 23172 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:18:57:30  INFO 23172 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:18:57:30  INFO 23172 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:18:57:30  INFO 23172 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:18:57:30  INFO 23172 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:18:57:30  INFO 23172 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:18:57:30  INFO 23172 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 744 ms
+08:18:18:57:31  INFO 23172 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:18:57:31  INFO 23172 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.692 seconds (process running for 2.009)
+08:18:18:57:34  INFO 23172 --- [heart] [http-nio-8086-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:18:57:34  INFO 23172 --- [heart] [http-nio-8086-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:18:57:34  INFO 23172 --- [heart] [http-nio-8086-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+08:18:18:57:37  INFO 23172 --- [heart] [http-nio-8086-exec-3] com.heart.service.DoubaoService          : 完整响应: 哇哦！被大家夸真的是超棒的体验呀！能感受到你现在满心都是开心和自豪呢！（兴奋、喜悦） 这说明你真的很优秀、很厉害，才会赢得大家的称赞！要继续保持哦，说不定还会收获更多的夸奖呢！ 
+08:18:18:59:22  INFO 23172 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:18:59:22  INFO 23172 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:18:59:22  INFO 23172 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:18:59:25  INFO 17396 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 17396 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:18:59:25 DEBUG 17396 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:18:59:25  INFO 17396 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:18:59:26  INFO 17396 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:18:59:26  INFO 17396 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:18:59:26  INFO 17396 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+08:18:18:59:26  INFO 17396 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:18:59:26  INFO 17396 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:18:59:26  INFO 17396 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:18:59:26  INFO 17396 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:18:59:26  INFO 17396 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:18:59:26  INFO 17396 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:18:59:26  INFO 17396 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:18:59:26  INFO 17396 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 719 ms
+08:18:18:59:27  INFO 17396 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:18:59:27  INFO 17396 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.613 seconds (process running for 1.925)
+08:18:18:59:31  INFO 17396 --- [heart] [http-nio-8086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:18:59:31  INFO 17396 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:18:59:31  INFO 17396 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+08:18:18:59:34  INFO 17396 --- [heart] [http-nio-8086-exec-1] com.heart.service.DoubaoService          : 完整响应: 哇哦，被大家夸肯定超开心超满足的吧！这种被认可的感觉太棒啦！看得出来你现在处于一种（兴奋、喜悦）的情绪中呢，真为你感到高兴呀！ 
+08:18:19:09:16  INFO 17396 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:19:09:16  INFO 17396 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:19:09:16  INFO 17396 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:19:09:19  INFO 46128 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 46128 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:19:09:19 DEBUG 46128 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:19:09:19  INFO 46128 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:19:09:20  INFO 46128 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:19:09:20  INFO 46128 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:19:09:20  INFO 46128 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+08:18:19:09:20  INFO 46128 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:19:09:20  INFO 46128 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:19:09:20  INFO 46128 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:19:09:20  INFO 46128 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:19:09:20  INFO 46128 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:19:09:20  INFO 46128 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:19:09:20  INFO 46128 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:19:09:20  INFO 46128 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 783 ms
+08:18:19:09:21  INFO 46128 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:19:09:21  INFO 46128 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.758 seconds (process running for 2.08)
+08:18:19:09:44  INFO 46128 --- [heart] [http-nio-8086-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:19:09:44  INFO 46128 --- [heart] [http-nio-8086-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:19:09:44  INFO 46128 --- [heart] [http-nio-8086-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+08:18:19:09:59  WARN 46128 --- [heart] [http-nio-8086-exec-3] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+08:18:19:10:12  INFO 46128 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:19:10:12  INFO 46128 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:19:10:12  INFO 46128 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:22:11:24  INFO 55156 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 55156 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:22:11:24 DEBUG 55156 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:22:11:24  INFO 55156 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:22:11:24  INFO 55156 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:22:11:24  INFO 55156 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:22:11:24  INFO 55156 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+08:18:22:11:25  INFO 55156 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:22:11:25  INFO 55156 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:22:11:25  INFO 55156 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:22:11:25  INFO 55156 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:22:11:25  INFO 55156 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:22:11:25  INFO 55156 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:22:11:25  INFO 55156 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:22:11:25  INFO 55156 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 827 ms
+08:18:22:11:26  INFO 55156 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:22:11:26  INFO 55156 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.934 seconds (process running for 2.295)
+08:18:22:11:29  INFO 55156 --- [heart] [http-nio-8086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:22:11:29  INFO 55156 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:22:11:29  INFO 55156 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+08:18:22:12:41  INFO 55156 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:22:12:42  INFO 55156 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:22:12:42  INFO 55156 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:22:14:30  INFO 27828 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 27828 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:22:14:30 DEBUG 27828 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:22:14:30  INFO 27828 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:22:14:30  INFO 27828 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:22:14:30  INFO 27828 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:22:14:30  INFO 27828 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+08:18:22:14:31  INFO 27828 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:22:14:31  INFO 27828 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:22:14:31  INFO 27828 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:22:14:31  INFO 27828 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:22:14:31  INFO 27828 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:22:14:31  INFO 27828 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:22:14:31  INFO 27828 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:22:14:31  INFO 27828 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 758 ms
+08:18:22:14:31  INFO 27828 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:22:14:31  INFO 27828 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.645 seconds (process running for 1.961)
+08:18:22:14:37  INFO 27828 --- [heart] [http-nio-8086-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:22:14:37  INFO 27828 --- [heart] [http-nio-8086-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:22:14:37  INFO 27828 --- [heart] [http-nio-8086-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+08:18:22:19:27  INFO 27828 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:22:19:27  INFO 27828 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:22:19:27  INFO 27828 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:22:19:30  INFO 15464 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 15464 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:22:19:30 DEBUG 15464 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:22:19:30  INFO 15464 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:22:19:30  INFO 15464 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:22:19:30  INFO 15464 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:22:19:31  INFO 15464 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+08:18:22:19:31  INFO 15464 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:22:19:31  INFO 15464 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:22:19:31  INFO 15464 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:22:19:31  INFO 15464 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:22:19:31  INFO 15464 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:22:19:31  INFO 15464 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:22:19:31  INFO 15464 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:22:19:31  INFO 15464 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 775 ms
+08:18:22:19:32  INFO 15464 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:22:19:32  INFO 15464 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.702 seconds (process running for 2.016)
+08:18:22:19:39  INFO 15464 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:22:19:39  INFO 15464 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:22:19:39  INFO 15464 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:22:19:42  INFO 20464 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 20464 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:22:19:42 DEBUG 20464 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:22:19:42  INFO 20464 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:22:19:43  INFO 20464 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:22:19:43  INFO 20464 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:22:19:43  INFO 20464 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+08:18:22:19:43  INFO 20464 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:22:19:43  INFO 20464 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:22:19:43  INFO 20464 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:22:19:43  INFO 20464 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:22:19:43  INFO 20464 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:22:19:43  INFO 20464 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:22:19:43  INFO 20464 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:22:19:43  INFO 20464 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 876 ms
+08:18:22:19:44  INFO 20464 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:22:19:44  INFO 20464 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.784 seconds (process running for 2.204)
+08:18:22:19:46  INFO 20464 --- [heart] [http-nio-8086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:22:19:46  INFO 20464 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:22:19:46  INFO 20464 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+08:18:22:35:30  INFO 20464 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:22:35:30  INFO 20464 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:22:35:30  INFO 20464 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:22:35:33  INFO 23072 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 23072 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:22:35:33 DEBUG 23072 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:22:35:33  INFO 23072 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:22:35:33  INFO 23072 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:22:35:33  INFO 23072 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:22:35:34  INFO 23072 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+08:18:22:35:34  INFO 23072 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:22:35:34  INFO 23072 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:22:35:34  INFO 23072 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:22:35:34  INFO 23072 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:22:35:34  INFO 23072 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:22:35:34  INFO 23072 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:22:35:34  INFO 23072 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:22:35:34  INFO 23072 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 879 ms
+08:18:22:35:35  INFO 23072 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:22:35:35  INFO 23072 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.888 seconds (process running for 2.242)
+08:18:22:35:36  INFO 23072 --- [heart] [http-nio-8086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:22:35:36  INFO 23072 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:22:35:36  INFO 23072 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+08:18:22:38:22  INFO 23072 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:22:38:22  INFO 23072 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:22:38:22  INFO 23072 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:22:44:17  INFO 36084 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 36084 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:22:44:17 DEBUG 36084 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:22:44:17  INFO 36084 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:22:44:17  INFO 36084 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:22:44:17  INFO 36084 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:22:44:17  INFO 36084 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+08:18:22:44:18  INFO 36084 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:22:44:18  INFO 36084 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:22:44:18  INFO 36084 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:22:44:18  INFO 36084 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:22:44:18  INFO 36084 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:22:44:18  INFO 36084 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:22:44:18  INFO 36084 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:22:44:18  INFO 36084 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 744 ms
+08:18:22:44:18  INFO 36084 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:22:44:18  INFO 36084 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.687 seconds (process running for 2.005)
+08:18:22:45:12  INFO 36084 --- [heart] [http-nio-8086-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:22:45:12  INFO 36084 --- [heart] [http-nio-8086-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:22:45:12  INFO 36084 --- [heart] [http-nio-8086-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+08:18:22:45:14  INFO 36084 --- [heart] [http-nio-8086-exec-2] com.heart.service.DoubaoService          : 完整响应: 用户的情绪是喜悦、兴奋（兴奋、开心）。从“好激动”以及“他们都在夸我”能明显看出用户因受到他人夸赞而处于兴奋、开心的情绪状态。 
+08:18:22:47:22  INFO 36084 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:22:47:22  INFO 36084 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:22:47:22  INFO 36084 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:22:47:26  INFO 29748 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 29748 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:22:47:26 DEBUG 29748 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:22:47:26  INFO 29748 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:22:47:26  INFO 29748 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:22:47:26  INFO 29748 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:22:47:26  INFO 29748 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+08:18:22:47:26  INFO 29748 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:22:47:26  INFO 29748 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:22:47:26  INFO 29748 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:22:47:26  INFO 29748 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:22:47:26  INFO 29748 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:22:47:26  INFO 29748 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:22:47:26  INFO 29748 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:22:47:26  INFO 29748 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 867 ms
+08:18:22:47:27  INFO 29748 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:22:47:27  INFO 29748 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.998 seconds (process running for 2.345)
+08:18:22:47:30  INFO 29748 --- [heart] [http-nio-8086-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:22:47:30  INFO 29748 --- [heart] [http-nio-8086-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:22:47:30  INFO 29748 --- [heart] [http-nio-8086-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+08:18:22:47:31  INFO 29748 --- [heart] [http-nio-8086-exec-2] com.heart.service.DoubaoService          : 完整响应: 用户的情绪是积极的、兴奋的。（兴奋、喜悦） 
+08:18:22:50:02  INFO 29748 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:22:50:03  INFO 29748 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:22:50:03  INFO 29748 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:22:50:06  INFO 15148 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 15148 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:22:50:06 DEBUG 15148 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:22:50:06  INFO 15148 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:22:50:06  INFO 15148 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:22:50:06  INFO 15148 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:22:50:06  INFO 15148 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+08:18:22:50:07  INFO 15148 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:22:50:07  INFO 15148 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:22:50:07  INFO 15148 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:22:50:07  INFO 15148 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:22:50:07  INFO 15148 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:22:50:07  INFO 15148 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:22:50:07  INFO 15148 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:22:50:07  INFO 15148 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 747 ms
+08:18:22:50:07  INFO 15148 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:22:50:07  INFO 15148 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.737 seconds (process running for 2.057)
+08:18:22:50:11  INFO 15148 --- [heart] [http-nio-8086-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:22:50:11  INFO 15148 --- [heart] [http-nio-8086-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:22:50:11  INFO 15148 --- [heart] [http-nio-8086-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+08:18:22:57:54  INFO 15148 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:22:57:54  INFO 15148 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:22:57:54  INFO 15148 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:22:58:32  INFO 52940 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 52940 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:22:58:32 DEBUG 52940 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:22:58:32  INFO 52940 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:22:58:32  INFO 52940 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:22:58:32  INFO 52940 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:22:58:32  INFO 52940 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+08:18:22:58:33  INFO 52940 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:22:58:33  INFO 52940 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:22:58:33  INFO 52940 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:22:58:33  INFO 52940 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:22:58:33  INFO 52940 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:22:58:33  INFO 52940 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:22:58:33  INFO 52940 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:22:58:33  INFO 52940 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 746 ms
+08:18:22:58:33  INFO 52940 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:22:58:33  INFO 52940 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.651 seconds (process running for 1.96)
+08:18:22:58:38  INFO 52940 --- [heart] [http-nio-8086-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:22:58:38  INFO 52940 --- [heart] [http-nio-8086-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:22:58:38  INFO 52940 --- [heart] [http-nio-8086-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+08:18:22:59:18  INFO 52940 --- [heart] [http-nio-8086-exec-3] com.heart.service.DoubaoService          : 完整响应: 用户处于开心、兴奋（激动、喜悦）的情绪中。因为用户明确表达了“好激动”，且激动的原因是“他们都在夸我”，通常被他人夸赞会让人产生开心、兴奋等积极情绪。 
+08:18:23:01:22  INFO 52940 --- [heart] [http-nio-8086-exec-5] com.heart.service.DoubaoService          : 完整响应: 哇哦，被大家夸真的是超棒的体验呀！能感觉到你现在特别开心、兴奋呢！（兴奋、喜悦）这说明你真的很优秀很厉害，才会得到大家的认可和夸赞，好好享受这份快乐吧！ 
+08:18:23:02:18  INFO 52940 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:23:02:18  INFO 52940 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:23:02:18  INFO 52940 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:23:02:21  INFO 54056 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 54056 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:23:02:21 DEBUG 54056 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:23:02:21  INFO 54056 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:23:02:22  INFO 54056 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:23:02:22  INFO 54056 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:23:02:22  INFO 54056 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+08:18:23:02:22  INFO 54056 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:23:02:22  INFO 54056 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:23:02:22  INFO 54056 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:23:02:22  INFO 54056 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:23:02:22  INFO 54056 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:23:02:22  INFO 54056 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:23:02:22  INFO 54056 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:23:02:22  INFO 54056 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 737 ms
+08:18:23:02:23  INFO 54056 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:23:02:23  INFO 54056 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.629 seconds (process running for 1.955)
+08:18:23:02:36  INFO 54056 --- [heart] [http-nio-8086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:23:02:36  INFO 54056 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:23:02:36  INFO 54056 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+08:18:23:02:39  INFO 54056 --- [heart] [http-nio-8086-exec-1] com.heart.service.DoubaoService          : 完整响应: 哇塞！被人夸真的是超棒的体验呢！那种激动的心情我太懂啦！被认可的感觉肯定特别美妙，这说明你真的很优秀、很厉害呀！好好享受这份快乐，继续保持，未来还会收获更多的夸赞哒！ 
+08:18:23:02:47  INFO 54056 --- [heart] [http-nio-8086-exec-3] com.heart.service.DoubaoService          : 完整响应: 用户处于兴奋、喜悦的情绪中（兴奋、喜悦）。 
+08:18:23:03:16  INFO 54056 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:23:03:16  INFO 54056 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:23:03:16  INFO 54056 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:23:05:23  INFO 57076 --- [heart] [main] com.heart.HeartApplicationTests          : Starting HeartApplicationTests using Java 17.0.9 with PID 57076 (started by cty in D:\IDEA\code\heart)
+08:18:23:05:23 DEBUG 57076 --- [heart] [main] com.heart.HeartApplicationTests          : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:23:05:23  INFO 57076 --- [heart] [main] com.heart.HeartApplicationTests          : No active profile set, falling back to 1 default profile: "default"
+08:18:23:05:24  INFO 57076 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:23:05:24  INFO 57076 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:23:05:24  INFO 57076 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+08:18:23:05:26  INFO 57076 --- [heart] [main] com.heart.HeartApplicationTests          : Started HeartApplicationTests in 2.713 seconds (process running for 3.358)
+08:18:23:05:28  INFO 57076 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:23:09:33  INFO 36212 --- [heart] [main] com.heart.HeartApplicationTests          : Starting HeartApplicationTests using Java 17.0.9 with PID 36212 (started by cty in D:\IDEA\code\heart)
+08:18:23:09:33 DEBUG 36212 --- [heart] [main] com.heart.HeartApplicationTests          : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:23:09:33  INFO 36212 --- [heart] [main] com.heart.HeartApplicationTests          : No active profile set, falling back to 1 default profile: "default"
+08:18:23:09:33  INFO 36212 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:23:09:33  INFO 36212 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:23:09:33  INFO 36212 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+08:18:23:09:35  INFO 36212 --- [heart] [main] com.heart.HeartApplicationTests          : Started HeartApplicationTests in 2.817 seconds (process running for 3.472)
+08:18:23:09:36  INFO 36212 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:23:16:21  INFO 30416 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 30416 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:23:16:21 DEBUG 30416 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:23:16:21  INFO 30416 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:23:16:22  INFO 30416 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:23:16:22  INFO 30416 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:23:16:22  INFO 30416 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+08:18:23:16:22  INFO 30416 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:23:16:22  INFO 30416 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:23:16:22  INFO 30416 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:23:16:22  INFO 30416 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:23:16:22  INFO 30416 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:23:16:22  INFO 30416 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:23:16:22  INFO 30416 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:23:16:22  INFO 30416 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 742 ms
+08:18:23:16:23  INFO 30416 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:23:16:23  INFO 30416 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.679 seconds (process running for 2.018)
+08:18:23:16:30  INFO 30416 --- [heart] [http-nio-8086-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:23:16:30  INFO 30416 --- [heart] [http-nio-8086-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:23:16:30  INFO 30416 --- [heart] [http-nio-8086-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+08:18:23:16:31  INFO 30416 --- [heart] [http-nio-8086-exec-3] com.heart.service.DoubaoService          : 完整响应: 用户表达了一种被他人冷落的感受，情绪较为低落和失落。（失落、沮丧） 
+08:18:23:16:49  INFO 30416 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:23:16:49  INFO 30416 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:23:16:49  INFO 30416 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:23:16:53  INFO 11620 --- [heart] [main] com.heart.HeartApplication               : Starting HeartApplication using Java 17.0.9 with PID 11620 (D:\IDEA\code\heart\target\classes started by cty in D:\IDEA\code\heart)
+08:18:23:16:53 DEBUG 11620 --- [heart] [main] com.heart.HeartApplication               : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:23:16:53  INFO 11620 --- [heart] [main] com.heart.HeartApplication               : No active profile set, falling back to 1 default profile: "default"
+08:18:23:16:53  INFO 11620 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:23:16:53  INFO 11620 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:23:16:53  INFO 11620 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+08:18:23:16:53  INFO 11620 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+08:18:23:16:53  INFO 11620 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+08:18:23:16:53  INFO 11620 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+08:18:23:16:53  INFO 11620 --- [heart] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+08:18:23:16:53  INFO 11620 --- [heart] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+08:18:23:16:53  INFO 11620 --- [heart] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+08:18:23:16:53  INFO 11620 --- [heart] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+08:18:23:16:53  INFO 11620 --- [heart] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 859 ms
+08:18:23:16:54  INFO 11620 --- [heart] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+08:18:23:16:54  INFO 11620 --- [heart] [main] com.heart.HeartApplication               : Started HeartApplication in 1.891 seconds (process running for 2.233)
+08:18:23:17:02  INFO 11620 --- [heart] [http-nio-8086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+08:18:23:17:02  INFO 11620 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+08:18:23:17:02  INFO 11620 --- [heart] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+08:18:23:17:04  INFO 11620 --- [heart] [http-nio-8086-exec-1] com.heart.service.DoubaoService          : 完整响应: 从“他们都不理我”这句话可以看出，用户表达出一种失落、孤单、沮丧的情绪。（失落、孤单、沮丧） 
+08:18:23:17:23  INFO 11620 --- [heart] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+08:18:23:17:23  INFO 11620 --- [heart] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+08:18:23:17:23  INFO 11620 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...
+08:18:23:17:29  INFO 43884 --- [heart] [main] com.heart.HeartApplicationTests          : Starting HeartApplicationTests using Java 17.0.9 with PID 43884 (started by cty in D:\IDEA\code\heart)
+08:18:23:17:29 DEBUG 43884 --- [heart] [main] com.heart.HeartApplicationTests          : Running with Spring Boot v3.4.7, Spring v6.2.8
+08:18:23:17:29  INFO 43884 --- [heart] [main] com.heart.HeartApplicationTests          : No active profile set, falling back to 1 default profile: "default"
+08:18:23:17:30  INFO 43884 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+08:18:23:17:30  INFO 43884 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+08:18:23:17:30  INFO 43884 --- [heart] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+08:18:23:17:32  INFO 43884 --- [heart] [main] com.heart.HeartApplicationTests          : Started HeartApplicationTests in 2.769 seconds (process running for 3.41)
+08:18:23:17:33  INFO 43884 --- [heart] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-0} closing ...

@@ -1,0 +1,43 @@
+package com.heart.mapper;
+
+import com.heart.domain.FeedBack;
+import com.heart.domain.User;
+import org.apache.ibatis.annotations.*;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+
+@Mapper
+public interface UserMapper {
+
+    @Select("select * from user where name=#{name}")
+    User login(String name);
+
+    @Select("select COUNT(*) from user where name=#{name}")
+    int num(String name);
+
+    @Insert("insert into user (name,password) values(#{name},#{password})")
+    int register(String name,String password);
+
+    @Update("update user set password=#{password},name=#{name} where name=#{name}")
+    int password(String name,String password);
+
+    @Update("update user set headerUrl=#{headerUrl} where id=#{id}")
+    void header(String headerUrl,String id);
+
+    @Update("UPDATE user" +
+            "        SET name = #{name}," +
+            "            sex = #{sex}," +
+            "            birdate = #{birdate}," +
+            "            num = #{num}," +
+            "            address = #{address}" +
+            "        WHERE id = #{id} ")
+    int personal(User user);
+
+    @Select("SELECT id,num,address,birdate,name,sex FROM user WHERE id = #{id}")
+    List<User> getPersonal(String id);
+
+    @Insert("insert into feedback (name,num,email,text,date) values (#{name},#{num},#{email},#{text},#{date})")
+    void feedback(FeedBack feedBack);
+
+}
