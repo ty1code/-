@@ -58,8 +58,19 @@ public class ChatController {
         catch (Exception e){
             return Result.error(result,"系统错误");
         }
+    }
 
-
+    @PostMapping("/story")
+    public Result story(@RequestBody String userMessage) throws Exception {
+        List<String> story=new ArrayList<>();
+        String chatBack =aiService.chatStory(userMessage);
+        try{
+            System.out.println(story);
+            return Result.success(chatBack);
+        }
+        catch (Exception e){
+            return Result.error(chatBack,"系统错误");
+        }
     }
 
 

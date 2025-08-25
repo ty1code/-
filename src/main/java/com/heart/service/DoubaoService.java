@@ -54,6 +54,8 @@ public class DoubaoService {
 //                });
 //    }
 */
+
+    //ai问答
     public String chatWithAI(String userMessage) {
         List<ChatMessage> messages = new ArrayList<>();
 
@@ -91,6 +93,7 @@ public class DoubaoService {
         return fullResponse.toString();
     }
 
+    //emo
     public String chatCiYun(String userMessage) {
         List<ChatMessage> EmotionWord = new ArrayList<>();
 
@@ -98,6 +101,44 @@ public class DoubaoService {
         EmotionWord.add(ChatMessage.builder()
                 .role(ChatMessageRole.SYSTEM)
                 .content("分析一下用户的情绪，并将情绪描述词放在()中")
+                .build());
+
+        // 用户消息
+        EmotionWord.add(ChatMessage.builder()
+                .role(ChatMessageRole.USER)
+                .content(userMessage)
+                .build());
+
+        // 构建请求时关闭流式传输
+        ChatCompletionRequest emorequest = ChatCompletionRequest.builder()
+                .model("doubao-1-5-vision-pro-32k-250115")
+                .messages(EmotionWord)
+                .stream(false) // 关键修改：关闭流式
+                .build();
+
+        // 保持流式请求但收集所有片段
+        StringBuilder fullResponse = new StringBuilder();
+
+        arkService.streamChatCompletion(emorequest)
+                .blockingForEach(choice -> { // 阻塞式遍历所有响应片段
+                    if (!choice.getChoices().isEmpty()) {
+                        String content = (String) choice.getChoices().get(0).getMessage().getContent();
+                        fullResponse.append(content);
+                    }
+                });
+        logger.info("完整响应: " + fullResponse);
+        return fullResponse.toString();
+    }
+
+
+    //故事续写
+    public String chatStory(String userMessage) {
+        List<ChatMessage> EmotionWord = new ArrayList<>();
+
+        // 系统角色消息
+        EmotionWord.add(ChatMessage.builder()
+                .role(ChatMessageRole.SYSTEM)
+                .content("请续写故事")
                 .build());
 
         // 用户消息
