@@ -20,3 +20,8 @@ logging:
   file:
     path: "logs/${spring.application.name}"
 
+# application.yml 配置文件示例
+mybatis:
+  configuration:
+    # 开启自动驼峰命名规则映射
+    map-underscore-to-camel-case: true

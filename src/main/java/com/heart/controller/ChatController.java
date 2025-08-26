@@ -1,5 +1,7 @@
 package com.heart.controller;
 
+import com.heart.domain.ChatMsg;
+import com.heart.mapper.RecordMapper;
 import com.heart.service.DoubaoService;
 //import com.heart.service.SoundService;
 //import com.heart.service.UbSevice;
@@ -9,6 +11,7 @@ import com.heart.util.Result;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -19,6 +22,8 @@ public class ChatController {
     @Autowired
     private DoubaoService aiService;
 
+    @Autowired
+    private RecordMapper recordMapper;
 
     //@Autowired
     //private SoundService soundService;
@@ -30,11 +35,11 @@ public class ChatController {
 
 
     @PostMapping("/chat")
-    public Result chat(@RequestBody String userMessage) throws Exception {
-        //String string = aiService.chatWithAI(userMessage);
-        //System.out.println("con："+string);
-        String chatBack =aiService.chatWithAI(userMessage);
+    public Result chat(@RequestBody ChatMsg chatMsg) throws Exception {
 
+        recordMapper.chatRecord(chatMsg.getUserMessage(), null,LocalDateTime.now());
+        String chatBack =aiService.chatWithAI(chatMsg.getUserMessage());
+        recordMapper.chatRecord(null,chatBack,LocalDateTime.now());
         try{
             xunfeiService.Tts(chatBack);
             return Result.success(chatBack);
@@ -47,9 +52,9 @@ public class ChatController {
     }
 
     @PostMapping("/emo")
-    public Result emo(@RequestBody String userMessage) throws Exception {
+    public Result emo(@RequestBody ChatMsg chatMsg) throws Exception {
         List<String> result=new ArrayList<>();
-        String chatBack =aiService.chatCiYun(userMessage);
+        String chatBack =aiService.chatCiYun(chatMsg.getUserMessage());
         result= KuoHao.extractTextInBrackets(chatBack,false);
         try{
             System.out.println(result);
@@ -61,9 +66,9 @@ public class ChatController {
     }
 
     @PostMapping("/story")
-    public Result story(@RequestBody String userMessage) throws Exception {
+    public Result story(@RequestBody ChatMsg chatMsg) throws Exception {
         List<String> story=new ArrayList<>();
-        String chatBack =aiService.chatStory(userMessage);
+        String chatBack =aiService.chatStory(chatMsg.getUserMessage());
         try{
             System.out.println(story);
             return Result.success(chatBack);
