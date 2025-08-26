@@ -4,6 +4,7 @@ import com.heart.domain.FeedBack;
 import com.heart.domain.User;
 import com.heart.mapper.UserMapper;
 import com.heart.service.UserService;
+import com.heart.util.JwtUtls;
 import com.heart.util.Result;
 import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -11,9 +12,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.text.SimpleDateFormat;
 import java.time.LocalDateTime;
-import java.util.ArrayList;
-import java.util.Date;
-import java.util.List;
+import java.util.*;
 
 @RestController
 @CrossOrigin
@@ -28,7 +27,13 @@ public class UserController {
     public Result login(@RequestParam String name, @RequestParam String password){
         User user = userMapper.login(name);
         if(userService.login(name, password)){
-            return Result.success(user.getId());
+            Map<String,Object> claims=new HashMap<>();
+            claims.put("name",name);
+            claims.put("password",password);
+            //System.out.println("userController用户id"+userMapper.getId(name));检查用户id是否成功存入
+            claims.put("userid",userMapper.getId(name));//把用户ID加进去
+            String jwt = JwtUtls.generateJwt(claims);
+            return Result.success(jwt);
         } else
             return Result.error("500","输入错误，请重新输入");
     }

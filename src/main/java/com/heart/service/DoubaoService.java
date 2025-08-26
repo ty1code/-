@@ -100,7 +100,7 @@ public class DoubaoService {
         // 系统角色消息
         EmotionWord.add(ChatMessage.builder()
                 .role(ChatMessageRole.SYSTEM)
-                .content("分析一下用户的情绪，并将情绪描述词放在()中")
+                .content("分析一下用户的情绪，并将情绪描述词放在[]中")
                 .build());
 
         // 用户消息

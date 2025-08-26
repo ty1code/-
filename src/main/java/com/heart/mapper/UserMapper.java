@@ -2,6 +2,7 @@ package com.heart.mapper;
 
 import com.heart.domain.FeedBack;
 import com.heart.domain.User;
+import com.tencentcloudapi.tiw.v20190919.models.UserListItem;
 import org.apache.ibatis.annotations.*;
 import org.springframework.stereotype.Service;
 
@@ -40,5 +41,8 @@ public interface UserMapper {
 
     @Insert("insert into feedback (name,num,email,text,date) values (#{name},#{num},#{email},#{text},#{date})")
     void feedback(FeedBack feedBack);
+
+    @Select("select id from user where name=#{name}")
+    Integer getId(String name);
 
 }

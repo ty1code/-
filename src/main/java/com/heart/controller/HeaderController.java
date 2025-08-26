@@ -21,8 +21,8 @@ public class HeaderController {
     public Result upload(MultipartFile file,String id) throws IOException {
         //String originalFilename = file.getOriginalFilename();//用file对象中的原始对象名
         System.out.println("用户id:"+id);
-        //String filePath="/usr/share/nginx/header/user"+id+".jpg";
-        String filePath="D:\\zhuomian\\upload\\user"+id+".jpg";
+        String filePath="/usr/share/nginx/header/user"+id+".jpg";
+        //String filePath="D:\\zhuomian\\upload\\user"+id+".jpg";
 
         try{
             //file.transferTo(new File("/usr/share/nginx/html/"+"user.jpg"));

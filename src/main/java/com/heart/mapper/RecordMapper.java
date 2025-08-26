@@ -7,6 +7,7 @@ import java.time.LocalDateTime;
 
 @Mapper
 public interface RecordMapper {
-    @Insert("insert into chat_record (userMessage,chatBack,send_time) values (#{userMessage},#{chatBack},#{sendTime})")
-    void chatRecord(String userMessage, String chatBack, LocalDateTime sendTime);
+    //ai对话记录
+    @Insert("insert into chat_record (userMessage,chatBack,send_time,user_id) values (#{userMessage},#{chatBack},#{sendTime},#{userId})")
+    void chatRecord(String userMessage, String chatBack, LocalDateTime sendTime,int userId);
 }

@@ -6,8 +6,11 @@ import com.heart.service.DoubaoService;
 //import com.heart.service.SoundService;
 //import com.heart.service.UbSevice;
 import com.heart.service.XunfeiService;
+import com.heart.util.JwtUtls;
 import com.heart.util.KuoHao;
 import com.heart.util.Result;
+import io.jsonwebtoken.Claims;
+import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
@@ -35,11 +38,20 @@ public class ChatController {
 
 
     @PostMapping("/chat")
-    public Result chat(@RequestBody ChatMsg chatMsg) throws Exception {
+    public Result chat(@RequestBody ChatMsg chatMsg, HttpServletRequest req) throws Exception {
 
-        recordMapper.chatRecord(chatMsg.getUserMessage(), null,LocalDateTime.now());
+        //获取token并解析，从中获取id
+        String jwt = req.getHeader("token");
+        Claims claims = JwtUtls.parseJWT(jwt);
+        System.out.println("解析jwt："+claims);
+        System.out.println("token:"+jwt);
+        System.out.println("jwt中获取的id："+claims.get("userid"));
+
+
+        //把每段对话存起来
+        recordMapper.chatRecord(chatMsg.getUserMessage(), null,LocalDateTime.now(),(Integer) claims.get("userid"));
         String chatBack =aiService.chatWithAI(chatMsg.getUserMessage());
-        recordMapper.chatRecord(null,chatBack,LocalDateTime.now());
+        recordMapper.chatRecord(null,chatBack,LocalDateTime.now(),(Integer) claims.get("userid"));
         try{
             xunfeiService.Tts(chatBack);
             return Result.success(chatBack);

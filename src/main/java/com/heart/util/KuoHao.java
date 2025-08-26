@@ -40,7 +40,7 @@ public class KuoHao {
 
         // 正则表达式，匹配圆括号()中的内容
         // 这里使用非贪婪模式匹配，确保能正确处理多个括号的情况
-        Pattern pattern = Pattern.compile("\\（(.*?)\\）");
+        Pattern pattern = Pattern.compile("\\[(.*?)\\]");
         Matcher matcher = pattern.matcher(input);
 
         while (matcher.find()) {
