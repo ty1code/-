@@ -1,7 +1,7 @@
 package com.heart.controller;
 
 import com.heart.domain.WeatherInfo;
-import com.heart.service.WeatherService;
+import com.heart.service.impl.WeatherService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 

@@ -1,4 +1,4 @@
-package com.heart.service;
+package com.heart.service.impl;
 
 import com.heart.domain.User;
 import com.heart.mapper.UserMapper;

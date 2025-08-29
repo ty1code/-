@@ -1,6 +1,6 @@
 package com.heart.controller;
 
-import com.heart.service.FileOut;
+import com.heart.service.impl.FileOut;
 import com.heart.util.Result;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.core.io.FileSystemResource;
@@ -25,6 +25,7 @@ public class AudioController {
      * 向前端发MP3
      * @param fileName
      * @return
+     * http://47.108.52.221:8086/audio/sound 服务器存的MP3文件名就叫sound
      */
     @GetMapping("/audio/{fileName}")
     public ResponseEntity<Resource> getAudioFile(@PathVariable String fileName) {

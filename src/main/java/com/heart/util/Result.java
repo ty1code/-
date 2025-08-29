@@ -47,6 +47,13 @@ public class Result<T> {
         return result;
     }
 
+    public static Result error() {
+        Result result = new Result<>();
+        result.setCode("500");
+        result.setMsg("服务异常");
+        return result;
+    }
+
     public static <T> Result<T> success(T data) {
         Result<T> result = new Result<>(data);
         result.setCode("200");
@@ -65,7 +72,7 @@ public class Result<T> {
     public static Result error(String data) {
         Result result = new Result();
         result.setCode("500");
-        result.setMsg("失败");
+        result.setMsg("服务异常");
         result.setData(data);
         return result;
     }

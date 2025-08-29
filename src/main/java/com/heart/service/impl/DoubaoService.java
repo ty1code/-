@@ -1,6 +1,5 @@
-package com.heart.service;
+package com.heart.service.impl;
 
-import com.heart.util.KuoHao;
 import com.volcengine.ark.runtime.model.completion.chat.ChatCompletionRequest;
 import com.volcengine.ark.runtime.model.completion.chat.ChatMessage;
 import com.volcengine.ark.runtime.model.completion.chat.ChatMessageRole;
@@ -138,7 +137,7 @@ public class DoubaoService {
         // 系统角色消息
         EmotionWord.add(ChatMessage.builder()
                 .role(ChatMessageRole.SYSTEM)
-                .content("请续写故事")
+                .content("请续写故事，200字左右")
                 .build());
 
         // 用户消息
@@ -164,7 +163,7 @@ public class DoubaoService {
                         fullResponse.append(content);
                     }
                 });
-        logger.info("完整响应: " + fullResponse);
+        logger.info("story完整响应: " + fullResponse);
         return fullResponse.toString();
     }
 

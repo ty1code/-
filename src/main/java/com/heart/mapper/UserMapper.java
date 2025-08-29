@@ -36,13 +36,16 @@ public interface UserMapper {
             "        WHERE id = #{id} ")
     int personal(User user);
 
-    @Select("SELECT id,num,address,birdate,name,sex FROM user WHERE id = #{id}")
-    List<User> getPersonal(String id);
+    @Select("SELECT num,address,birdate,name,sex,headerUrl FROM user WHERE id = #{id}")
+    List<User> getPersonal(int id);
 
     @Insert("insert into feedback (name,num,email,text,date) values (#{name},#{num},#{email},#{text},#{date})")
     void feedback(FeedBack feedBack);
 
     @Select("select id from user where name=#{name}")
     Integer getId(String name);
+
+    @Select("select headerUrl,name from user where id=#{id}")
+    User gerHeader(int id);
 
 }

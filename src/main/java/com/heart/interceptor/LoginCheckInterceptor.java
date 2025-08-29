@@ -24,21 +24,22 @@ public class LoginCheckInterceptor implements HandlerInterceptor {
         log.info("请求的url: {}",url);
 
         //2.判断请求url中是否包含login，如果包含，说明是登录操作，放行。
-        if(url.contains("login")){
-            log.info("登录操作, 放行...");
+        if(url.contains("login") || url.contains("audio") || url.contains("register")){
+            log.info("登录/语音操作, 放行...");
             return true;
         }
 
         //3.获取请求头中的令牌（token）。
-        String jwt = req.getHeader("token");
+        String jwt = req.getHeader("Token");
         //System.out.println(jwt);
 
         //4.判断令牌是否存在，如果不存在，返回错误结果（未登录）。
         if(!StringUtils.hasLength(jwt)){
             log.info("请求头token为空,返回未登录的信息");
-            Result error = Result.error("500","NOT_LOGIN");
+            Result error = Result.error("500","NOT_LOGIN,token为空");
             //手动转换 对象--json --------> 阿里巴巴fastJSON
             String notLogin = JSONObject.toJSONString(error);
+            resp.setContentType("application/json;charset=UTF-8");
             resp.getWriter().write(notLogin);
             return false;
         }
@@ -49,9 +50,10 @@ public class LoginCheckInterceptor implements HandlerInterceptor {
         } catch (Exception e) {//jwt解析失败
             e.printStackTrace();
             log.info("解析令牌失败, 返回未登录错误信息");
-            Result error = Result.error("500","NOT_LOGIN");
+            Result error = Result.error("500","token已过期，请重新登录");
             //手动转换 对象--json --------> 阿里巴巴fastJSON
             String notLogin = JSONObject.toJSONString(error);
+            resp.setContentType("application/json;charset=UTF-8");
             resp.getWriter().write(notLogin);
             return false;
         }

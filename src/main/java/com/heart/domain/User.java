@@ -1,14 +1,15 @@
 package com.heart.domain;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
+import lombok.Data;
+
 
 public class User {
-
+    @JsonInclude(JsonInclude.Include.NON_NULL)
     private int id;
     private String name;
     @JsonInclude(JsonInclude.Include.NON_NULL)//为空时不返回
     private String password;
-    @JsonInclude(JsonInclude.Include.NON_NULL)
     private String headerUrl;
     private String sex;
     private String birdate;

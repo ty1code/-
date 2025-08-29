@@ -48,7 +48,7 @@ public class KuoHao {
                 // 包含括号本身
                 result.add(matcher.group(0));
             } else {
-                // 只包含括号内的内
+                // 只包含括号内的内荣
                 result.add(matcher.group(1));
             }
         }
