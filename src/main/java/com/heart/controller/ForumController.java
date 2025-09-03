@@ -5,6 +5,7 @@ import com.heart.domain.Forum;
 import com.heart.mapper.ForumMapper;
 import com.heart.util.JwtUtls;
 import com.heart.util.Result;
+import com.heart.util.UserThread;
 import io.jsonwebtoken.Claims;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
@@ -20,12 +21,17 @@ import java.util.List;
 public class ForumController {
     @Autowired
     private ForumMapper forumMapper;
+
+    @Autowired
+    private UserThread userThread;
+
 //    @Autowired
 //    HttpServletRequest req;
 
+    //保存论坛信息
     @PostMapping("/saveForum")
     public Result saveForum(@RequestBody Forum forum,HttpServletRequest req){
-
+        //forum.setUserId(userThread.getUserId());
         try{
             //解析token
             String jwt = req.getHeader("token");
@@ -38,7 +44,7 @@ public class ForumController {
             return Result.error();
         }
     }
-
+    //获取论坛信息
     @GetMapping("/getForum")
     public Result getDiary(HttpServletRequest req){
         try{

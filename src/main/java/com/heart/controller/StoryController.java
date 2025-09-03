@@ -41,6 +41,8 @@ public class StoryController {
     public Result getStory(){
         try{
 
+
+            //获取所有记录
             return Result.success(recordService.getStory());
         }catch (Exception e){
             return Result.error();

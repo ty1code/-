@@ -9,4 +9,6 @@ public class Forum {
     private String emo;
     private String title;
     private String text;
+    private int like;
+    private String createTime;
 }

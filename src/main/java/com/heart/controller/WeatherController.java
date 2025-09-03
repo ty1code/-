@@ -12,11 +12,13 @@ public class WeatherController {
     @Autowired
     private WeatherService weatherService;
 
+    //获取实时天气
     @GetMapping("/realtime/{cityCode}")
     public WeatherInfo getRealtimeWeather(@PathVariable String cityCode) {
         return weatherService.getRealtimeWeather(cityCode);
     }
 
+    //获取天气预报
     @GetMapping("/forecast/{cityCode}")
     public WeatherInfo getWeatherForecast(@PathVariable String cityCode) {
         return weatherService.getWeatherForecast(cityCode);

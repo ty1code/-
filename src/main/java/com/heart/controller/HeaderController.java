@@ -33,9 +33,9 @@ public class HeaderController {
 
         String id= claims.get("userid").toString();//Integer类型转String要用toString()
         System.out.println("用户id:"+id);
-        String URL="http://47.108.52.221:8085/user"+id+".jpg";//直接存URL
+        String URL="http://47.108.52.221:8085/user"+id+".jpg";//数据库直接存URL
 
-        String filePath="/usr/share/nginx/header/user"+id+".jpg";
+        String filePath="/usr/share/nginx/header/user"+id+".jpg";//文件地址
         //String filePath="D:\\zhuomian\\upload\\user"+id+".jpg";
 
         try{
@@ -43,7 +43,24 @@ public class HeaderController {
             file.transferTo(new File(filePath));//将当前文件（file）转移 / 复制到指定路径的目标文件中。
             userMapper.header(URL,id);
             System.out.println(filePath);
-            return Result.success(URL);
+
+            // 生成随机数（可以是时间戳或随机整数）
+            long randomValue = System.currentTimeMillis(); // 使用当前时间戳作为随机值
+            // 或者使用随机整数: int randomValue = new Random().nextInt(1000000);
+
+            // 拼接随机参数
+            String urlWithRandom;
+            if (URL.contains("?")) {
+                // 如果已有参数，用&连接
+                urlWithRandom = URL + "&random=" + randomValue;
+            } else {
+                // 如果没有参数，用?连接
+                urlWithRandom = URL + "?random=" + randomValue;
+            }
+
+
+
+            return Result.success(urlWithRandom);
         }catch (Exception e){
             return Result.error("图片传输错误");
         }
