@@ -3,6 +3,7 @@ package com.heart.controller;
 import com.heart.domain.FeedBack;
 import com.heart.domain.User;
 import com.heart.mapper.UserMapper;
+import com.heart.service.impl.LikeService;
 import com.heart.service.impl.SoundTreeImpl;
 import com.heart.service.impl.UserService;
 import com.heart.util.JwtUtls;
@@ -34,6 +35,9 @@ public class UserController {
     @Autowired
     SoundTreeImpl soundTreeImpl;
 
+    @Autowired
+    LikeService likeService;
+
 //    @Autowired
 //    HttpServletRequest req;
 
@@ -44,7 +48,7 @@ public class UserController {
         if(userService.login(name, password)){
             Map<String,Object> claims=new HashMap<>();
             claims.put("name",name);
-            claims.put("password",password);
+            //claims.put("password",password);
             //System.out.println("userController用户id"+userMapper.getId(name));检查用户id是否成功存入
             claims.put("userid",userMapper.getId(name));//把用户ID加进去
 
@@ -73,8 +77,11 @@ public class UserController {
 
     //修改密码
     @PostMapping("/password")
-    public Result password(@RequestParam String name, @RequestParam String password,HttpServletResponse response){
-        if(userService.password(name, password)){
+    public Result password(@RequestParam String name, @RequestParam String password,HttpServletRequest req){
+        String jwt = req.getHeader("token");
+        Claims claims = JwtUtls.parseJWT(jwt);
+        int userId=(int)claims.get("userid");
+        if(userService.password(name,password,userId)){
             return Result.success();
         }
         //response.setStatus(401);
@@ -87,8 +94,10 @@ public class UserController {
 
         String jwt = req.getHeader("token");
         Claims claims = JwtUtls.parseJWT(jwt);
-        user.setId((int)claims.get("userid"));
+        //user.setId((int)claims.get("userid"));
         try{
+            userService.clearCache((int)claims.get("userid"));
+            log.info("id为后面数字的用户信息变更，清理缓存：{}",user.getId());
             int num=userMapper.personal(user);
             if(num==1){
                 return Result.success();
@@ -109,6 +118,8 @@ public class UserController {
             int id=(int)claims.get("userid");
             List<User> list=userMapper.getPersonal(id);
 
+            int likeCount = likeService.findUserLikeCount(id);
+            System.out.println("点赞数量"+likeCount);
 
 
             if (list != null && !list.isEmpty()) {
@@ -119,22 +130,30 @@ public class UserController {
                 long randomValue = System.currentTimeMillis(); // 使用当前时间戳作为随机值
                 // 或者使用随机整数: int randomValue = new Random().nextInt(1000000);
 
-                // 拼接随机参数
-                String urlWithRandom;
-                if (originalUrl.contains("?")) {
-                    // 如果已有参数，用&连接
-                    urlWithRandom = originalUrl + "&random=" + randomValue;
-                } else {
-                    // 如果没有参数，用?连接
-                    urlWithRandom = originalUrl + "?random=" + randomValue;
+                if(originalUrl!=null){
+                    // 拼接随机参数
+                    String urlWithRandom;
+                    if (originalUrl.contains("?")) {
+                        // 如果已有参数，用&连接
+                        urlWithRandom = originalUrl + "&random=" + randomValue;
+                    } else {
+                        // 如果没有参数，用?连接
+                        urlWithRandom = originalUrl + "?random=" + randomValue;
+                    }
+                    // 更新用户对象中的headerUrl
+                    user.setHeaderUrl(urlWithRandom);
                 }
 
-                // 更新用户对象中的headerUrl
-                user.setHeaderUrl(urlWithRandom);
+
+
+                user.setLikeCount(likeCount);  // 赋值获赞数
             }
 
+            System.out.println(list);
             return Result.success(list);
         }catch (Exception e){
+            log.info("getper:",e);
+            //System.out.println(e);
             return Result.error("服务异常");
         }
     }

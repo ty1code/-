@@ -24,7 +24,7 @@ public class SoundTreeController {
     SoundTreeMapper soundTreeMapper;
 
     //上传声音
-    @PostMapping("/intoSound")
+    @PostMapping("/saveSound")
     public Result intoSound(HttpServletRequest req, MultipartFile file){
 
         String jwt= req.getHeader("token");
@@ -33,15 +33,14 @@ public class SoundTreeController {
         int id= (int) claims.get("userid");
         String id_str= claims.get("userid").toString();//Integer类型转String要用toString()
         System.out.println("用户id:"+id_str);
-        String filePath="/root/heartau/soundTree/user"+id_str;//声音路径
+        //String filePath="/root/heartau/soundTree/user"+id_str;//声音路径
+        String filePath="D:\\zhuomian\\heart\\upsound\\user"+id_str+".mp3";//声音路径
 
         try{
             //file.transferTo(new File("/usr/share/nginx/html/"+"user.jpg"));
             file.transferTo(new File(filePath));//将当前文件（file）转移 / 复制到指定路径的目标文件中。
             soundTreeMapper.intoSoundTree(filePath,id);
             System.out.println(filePath);
-
-
             return Result.success();
         }catch (Exception e){
             return Result.error("MP3路径存入错误");

@@ -15,6 +15,7 @@ public class User {
     private String birdate;
     private String num;
     private String address;
+    private int likeCount;
 
     @Override
     public String toString() {
@@ -27,7 +28,17 @@ public class User {
                 ", birdate='" + birdate + '\'' +
                 ", num='" + num + '\'' +
                 ", address='" + address + '\'' +
+                ", likeCount=" + likeCount +
                 '}';
+    }
+
+
+    public int getLikeCount() {
+        return likeCount;
+    }
+
+    public void setLikeCount(int likeCount) {
+        this.likeCount = likeCount;
     }
 
     public String getAddress() {

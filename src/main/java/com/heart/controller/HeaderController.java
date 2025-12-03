@@ -58,8 +58,7 @@ public class HeaderController {
                 urlWithRandom = URL + "?random=" + randomValue;
             }
 
-
-
+            // 返回包含随机参数的URL
             return Result.success(urlWithRandom);
         }catch (Exception e){
             return Result.error("图片传输错误");

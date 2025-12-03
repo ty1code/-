@@ -48,4 +48,9 @@ public class RecordServiceImpl implements RecordService {
         List<StoryRecord> storyRecords=storyRecordMapper.getStory((int)claims.get("userid"));
         return storyRecords;
     }
+
+    @Override
+    public void deleteStory(int id) {
+        storyRecordMapper.deleteStory(id);
+    }
 }

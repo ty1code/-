@@ -53,9 +53,12 @@ public class LoginCheckInterceptor implements HandlerInterceptor {
         //5.解析token，如果解析失败，返回错误结果（未登录）。
         try {
             Claims claims = JwtUtls.parseJWT(jwt);
+
             User user = new User();
             user.setId((Integer) claims.get("userid"));
-            user.setName((String) claims.get("username"));
+            user.setName((String) claims.get("name"));
+            userThread.setUser(user);
+
             //JwtUtls.parseJWT(jwt);//解析令牌
         } catch (Exception e) {//jwt解析失败
             e.printStackTrace();

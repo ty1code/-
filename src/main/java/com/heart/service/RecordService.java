@@ -11,4 +11,8 @@ public interface RecordService {
     List<StoryRecord> getStory();
 
 
+    void deleteStory(int id);
+
+
+
 }

@@ -12,7 +12,7 @@ import java.util.concurrent.TimeUnit;
 public class ChatConfig {
 
     //douBao大模型API秘钥
-    private String apiKey="ceaba47a-0d0e-41c0-a1e3-1d4aaa024633";
+    private String apiKey="ceab";
 
     //创建大模型服务
     @Bean(destroyMethod = "shutdownExecutor")

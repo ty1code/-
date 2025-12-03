@@ -53,10 +53,6 @@ public class ChatController {
         System.out.println("chattoken:"+jwt);
         System.out.println("jwt中获取的id："+claims.get("userid"));
 
-
-
-
-
         String chatBack = null;
         try {
             // 2. 存储用户消息
