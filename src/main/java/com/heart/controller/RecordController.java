@@ -27,14 +27,16 @@ public class RecordController {
 
 //    @Autowired
 //    HttpServletRequest req;
+
+    //获取聊天记录
     @GetMapping("/chatRecord")
     public Result<List<ChatMsg>> getChatRecord(HttpServletRequest req){
         //获取token并解析，从中获取id
         String jwt = req.getHeader("token");
         Claims claims = JwtUtls.parseJWT(jwt);
-//        System.out.println("解析jwt："+claims);
-//        System.out.println("token:"+jwt);
-//        System.out.println("jwt中获取的id："+claims.get("userid"));
+        System.out.println("解析jwt："+claims);
+        System.out.println("token:"+jwt);
+        System.out.println("jwt中获取的id："+claims.get("userid"));
 
         List<ChatMsg> chat=recordMapper.getChat((Integer) claims.get("userid"));
         try{
@@ -45,10 +47,11 @@ public class RecordController {
 
     }
 
+    //获取mbti记录
     @GetMapping("/getMbti")
     public Result<List<MbtiRecord>> getMbti(HttpServletRequest req){
 
-
+        //获取token并解析，从中获取id
         try{
             String jwt = req.getHeader("token");
             Claims claims = JwtUtls.parseJWT(jwt);

@@ -3,11 +3,15 @@ package com.heart.interceptor;
 import com.alibaba.fastjson.JSONObject;
 
 
+import com.heart.domain.User;
 import com.heart.util.JwtUtls;
 import com.heart.util.Result;
+import com.heart.util.UserThread;
+import io.jsonwebtoken.Claims;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 import org.springframework.util.StringUtils;
 import org.springframework.web.servlet.HandlerInterceptor;
@@ -16,6 +20,8 @@ import org.springframework.web.servlet.ModelAndView;
 @Slf4j
 @Component
 public class LoginCheckInterceptor implements HandlerInterceptor {
+    @Autowired
+    private UserThread userThread;
 
     @Override //目标资源方法运行前运行, 返回true: 放行, 放回false, 不放行
     public boolean preHandle(HttpServletRequest req, HttpServletResponse resp, Object handler) throws Exception {
@@ -46,7 +52,14 @@ public class LoginCheckInterceptor implements HandlerInterceptor {
 
         //5.解析token，如果解析失败，返回错误结果（未登录）。
         try {
-            JwtUtls.parseJWT(jwt);
+            Claims claims = JwtUtls.parseJWT(jwt);
+
+            User user = new User();
+            user.setId((Integer) claims.get("userid"));
+            user.setName((String) claims.get("name"));
+            userThread.setUser(user);
+
+            //JwtUtls.parseJWT(jwt);//解析令牌
         } catch (Exception e) {//jwt解析失败
             e.printStackTrace();
             log.info("解析令牌失败, 返回未登录错误信息");
@@ -71,5 +84,6 @@ public class LoginCheckInterceptor implements HandlerInterceptor {
     @Override //视图渲染完毕后运行, 最后运行
     public void afterCompletion(HttpServletRequest request, HttpServletResponse response, Object handler, Exception ex) throws Exception {
         System.out.println("afterCompletion...");
+        userThread.clear();
     }
 }

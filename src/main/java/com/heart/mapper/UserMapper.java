@@ -21,8 +21,8 @@ public interface UserMapper {
     @Insert("insert into user (name,password) values(#{name},#{password})")
     int register(String name,String password);
 
-    @Update("update user set password=#{password},name=#{name} where name=#{name}")
-    int password(String name,String password);
+    @Update("update user set password=#{password},name=#{name} where id=#{userId}")
+    int password(String name,String password,int userId);
 
     @Update("update user set headerUrl=#{headerUrl} where id=#{id}")
     void header(String headerUrl,String id);
@@ -48,4 +48,6 @@ public interface UserMapper {
     @Select("select headerUrl,name from user where id=#{id}")
     User gerHeader(int id);
 
+    @Select("select * from user where id=#{userId}")
+    User selectById(int userId);
 }

@@ -34,6 +34,7 @@ public class MbtiQuestion {
 //    private HttpServletRequest req;
 
 
+    //获取问题
     @GetMapping("/mbtique")
     public StringBuffer question() throws Exception{
         String apiKey = "73f5844f468af59be6fbfe1018886282";
@@ -68,6 +69,7 @@ public class MbtiQuestion {
                 .collect(Collectors.joining("&"));
     }
 
+    //提交答案
     @PostMapping("/answer")
     public StringBuffer answer(String answer,HttpServletRequest req) throws Exception{
         //System.out.println(answer);
@@ -96,7 +98,7 @@ public class MbtiQuestion {
         // 获取alphabet的值
         String alphabet = rootNode.get("result").get("alphabet").asText();
 
-        //
+        //解析token
         String jwt = req.getHeader("token");
         Claims claims = JwtUtls.parseJWT(jwt);
         recordMapper.mbtiRecord((int) claims.get("userid"),alphabet, LocalDateTime.now());

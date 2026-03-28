@@ -8,9 +8,23 @@ spring:
   datasource:
     type: com.alibaba.druid.pool.DruidDataSource
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://47.108.52.221:3306/heart?useSSL=false
+    url: jdbc:mysql://localhost:3306/heart?useSSL=false
     username: root
-    password: 040512@qC
+    password: *******
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 100MB   # 单个文件的最大大小
+      max-request-size: 110MB # 整个HTTP请求的最大大小（可包含多个文件和其他表单数据）
+      file-size-threshold: 512KB # 内存与磁盘存储的阈值 作用：决定上传的文件是先在内存中缓存(小于阈值)还是直接写入磁盘临时文件(大于阈值)
+  data:
+    redis:
+      database: 11
+      host: localhost
+      port: 6380
+      password: *****
+
+
 logging:
   level:
     com.heart: debug

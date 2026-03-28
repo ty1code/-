@@ -53,39 +53,6 @@ public class ChatController {
         System.out.println("chattoken:"+jwt);
         System.out.println("jwt中获取的id："+claims.get("userid"));
 
-
-//原始版本
-        //把每段对话存起来
-//        try{
-//            recordMapper.chatRecord(chatMsg.getUserMessage(), null,LocalDateTime.now(),(Integer) claims.get("userid"));
-//        }catch (Exception e){
-//            return Result.error("系统繁忙，请稍后再试");
-//        }
-//        String chatBack =aiService.chatWithAI(chatMsg.getUserMessage());
-//        recordMapper.chatRecord(null,chatBack,LocalDateTime.now(),(Integer) claims.get("userid"));
-//        try{
-//            xunfeiService.Tts(chatBack);
-//            return Result.success(chatBack);
-//        } catch (DataIntegrityViolationException e) {
-//            // 7. 捕获“数据完整性异常”（最外层异常，包含字段过长）
-//            // 判断是否是“字段过长”导致的异常
-//            if (e.getCause() instanceof MysqlDataTruncation) {
-//                MysqlDataTruncation truncationEx = (MysqlDataTruncation) e.getCause();
-//                // 进一步确认是 chatBack 字段过长（可选，更精准）
-//                if (truncationEx.getMessage().contains("chatBack")) {
-//                    return Result.error("AI回复内容过长，暂时无法存储对话，请尝试简化提问");
-//                }
-//                // 若其他字段过长（如userMessage），返回通用提示
-//                return Result.error("输入内容过长，请简化后重试");
-//            }
-//            // 其他数据完整性异常（如主键冲突），返回通用提示
-//            return Result.error("数据存储异常，请稍后再试");
-//
-//        } catch (Exception e){
-//            return Result.error(chatBack,"语音合成错误");
-//        }
-
-
         String chatBack = null;
         try {
             // 2. 存储用户消息
@@ -183,3 +150,6 @@ public class ChatController {
 //        System.out.println("sound,okok");
 //    }
 }
+
+
+

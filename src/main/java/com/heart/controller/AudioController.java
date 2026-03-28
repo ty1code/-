@@ -11,6 +11,8 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.io.File;
+import java.io.FileOutputStream;
+import java.io.OutputStream;
 //import static com.heart.service.SoundService.getAuthUrl;
 //import static com.heart.service.SoundService.websocketWork;
 
@@ -52,10 +54,10 @@ public class AudioController {
     }
 
 
-    /**
-     * 讯飞语音
-     * @return
-     */
+//    /**
+//     * 讯飞语音
+//     * @return
+//     */
 //    @PostMapping("/xunSound")
 //    public void Tts(@RequestParam String text) throws Exception {
 //        SoundConfig.text=text;

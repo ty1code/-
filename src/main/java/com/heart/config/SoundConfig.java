@@ -8,9 +8,9 @@ public class SoundConfig {
     // 地址与鉴权信息
     public static final String hostUrl = "https://tts-api.xfyun.cn/v2/tts";
     // 均到控制台-语音合成页面获取
-    public static final String APPID = "6da93241";
-    public static final String APISecret = "MjZkMWFjNWJhMWZmZDgzNmUxZjljZWI0";
-    public static final String APIKey = "f237cae74d78af65710a437f179f34a9";
+    public static final String APPID = "";
+    public static final String APISecret = "";
+    public static final String APIKey = "";
     // 合成文本
     public String text;  //"如果此刻你心里有一些沉甸甸的情绪，比如委屈、焦虑，或是说不清楚的低落，都可以慢慢讲给我听";
     // 合成文本编码格式
